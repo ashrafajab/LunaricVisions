@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio · Lunaric Visions</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="shortcut icon" href="Images/Logo.png" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/portfolio.css">
+</head>
+<body>
+
+<!-- custom cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<!-- preloader -->
+<div class="preloader">
+  <div class="preloader-content">
+    <div class="preloader-logo">
+      <img src="Images/Logo.png" alt="Lunaric Visions" class="logo-img preloader-logo-img">
+    </div>
+    <div class="preloader-bar"></div>
+    <p>Curating our work</p>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="logo">
+    <img src="Images/Logo.png" alt="Lunaric Visions" class="logo-img header-logo-img">
+    Lunaric<span>Visions</span>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="portfolio.html" class="active">Portfolio</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="portfolio-hero">
+  <div class="hero-bg"></div>
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-line"></span>
+        <span class="tag-text">Our work</span>
+      </div>
+      <h1>
+        <span class="line">A</span>
+        <span class="line">Portfolio</span>
+        <span class="line highlight">of</span>
+        <span class="line">Excellence</span>
+      </h1>
+      <p class="hero-sub">
+        Each project tells a story of collaboration, craftsmanship, and commitment to quality. From boutique brands to enterprise platforms, we approach every challenge with the same dedication.
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-number">6</span>
+          <span class="stat-label">Featured Projects</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number">30+</span>
+          <span class="stat-label">Total Projects</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number">87%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-logo-wrapper">
+        <img src="Images/Logo.png" alt="Lunaric Visions" class="hero-logo-display">
+        <div class="hero-logo-glow"></div>
+        <div class="hero-logo-glow-secondary"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER SECTION -->
+<section class="portfolio-filter">
+  <div class="filter-container">
+    <button class="filter-btn active" data-filter="all">All Projects</button>
+    <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+    <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+    <button class="filter-btn" data-filter="creative">Creative</button>
+    <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+    <button class="filter-btn" data-filter="finance">Finance</button>
+  </div>
+</section>
+
+<!-- PORTFOLIO GRID -->
+<section class="portfolio-grid">
+  
+  <!-- 1. Cedars of Lebanon -->
+  <div class="portfolio-item" data-category="creative lifestyle">
+    <div class="item-visual">
+      <img src="Images/Cedars of Lebanon.png" alt="Cedars of Lebanon" class="item-photo">
+      <div class="item-overlay">
+        <span>View Project</span>
+      </div>
+    </div>
+    <div class="item-content">
+      <span class="item-tag">Cultural Heritage</span>
+      <h3 class="item-title">Cedars of Lebanon</h3>
+      <p class="item-desc">Interactive storytelling platform with immersive maps, historical timelines, and a seamless donation system for preservation efforts.</p>
+      <div class="item-tech">
+        <span>Mapbox</span>
+        <span>Stripe</span>
+        <span>GSAP</span>
+        <span>React</span>
+      </div>
+      <div class="item-features">
+        <span>Immersive storytelling</span>
+        <span>Interactive map</span>
+        <span>Donation system</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. YG Media -->
+  <div class="portfolio-item" data-category="creative">
+    <div class="item-visual">
+      <img src="Images/YG Media.png" alt="YG Media" class="item-photo">
+      <div class="item-overlay">
+        <span>View Project</span>
+      </div>
+    </div>
+    <div class="item-content">
+      <span class="item-tag">Media & Production</span>
+      <h3 class="item-title">YG Media</h3>
+      <p class="item-desc">Dynamic video portfolio with real-time project tracking, custom CMS, and a sleek interface for showcasing creative work.</p>
+      <div class="item-tech">
+        <span>React</span>
+        <span>Sanity</span>
+        <span>WebSockets</span>
+        <span>Tailwind</span>
+      </div>
+      <div class="item-features">
+        <span>Video portfolio</span>
+        <span>Real-time tracker</span>
+        <span>Custom CMS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Sanctum International -->
+  <div class="portfolio-item" data-category="finance">
+    <div class="item-visual">
+      <img src="Images/Sanctum International.png" alt="Sanctum International" class="item-photo">
+      <div class="item-overlay">
+        <span>View Project</span>
+      </div>
+    </div>
+    <div class="item-content">
+      <span class="item-tag">Premium Finance</span>
+      <h3 class="item-title">Sanctum International</h3>
+      <p class="item-desc">Secure wealth management platform featuring client dashboards, encrypted document exchange, and personalized investment insights.</p>
+      <div class="item-tech">
+        <span>Node.js</span>
+        <span>PostgreSQL</span>
+        <span>Encryption</span>
+        <span>Vue.js</span>
+      </div>
+      <div class="item-features">
+        <span>Data security</span>
+        <span>Client dashboard</span>
+        <span>Investment engine</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Rider's Domain -->
+  <div class="portfolio-item" data-category="lifestyle ecommerce">
+    <div class="item-visual">
+       <img src="Images/Rider's Domain.png" alt="Rider's Domain" class="item-photo">
+      <div class="item-overlay">
+        <span>View Project</span>
+      </div>
+    </div>
+    <div class="item-content">
+      <span class="item-tag">Lifestyle & E-commerce</span>
+      <h3 class="item-title">Rider's Domain</h3>
+      <p class="item-desc">Premium mountain biking e-commerce platform with product showcases, trail guides, community forums, and integrated booking for bike tours.</p>
+      <div class="item-tech">
+        <span>Shopify</span>
+        <span>Mapbox</span>
+        <span>React</span>
+        <span>Node.js</span>
+      </div>
+      <div class="item-features">
+        <span>E-commerce</span>
+        <span>Trail guides</span>
+        <span>Community forums</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. OceanLand -->
+  <div class="portfolio-item" data-category="hospitality ecommerce">
+    <div class="item-visual">
+      <img src="Images/OceanLand.png" alt="OceanLand" class="item-photo">
+      <div class="item-overlay">
+        <span>View Project</span>
+      </div>
+    </div>
+    <div class="item-content">
+      <span class="item-tag">Luxury Hospitality</span>
+      <h3 class="item-title">OceanLand</h3>
+      <p class="item-desc">Immersive marine life resort platform with virtual tours, seamless booking integration, and interactive exhibits for an unforgettable guest experience.</p>
+      <div class="item-tech">
+        <span>React</span>
+        <span>Stripe</span>
+        <span>Three.js</span>
+        <span>Node.js</span>
+      </div>
+      <div class="item-features">
+        <span>Virtual tours</span>
+        <span>Booking engine</span>
+        <span>Interactive exhibits</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Gymnadance -->
+  <div class="portfolio-item" data-category="creative lifestyle">
+    <div class="item-visual">
+      <img src="Images/Gymnadance.png" alt="Gymnadance" class="item-photo">
+      <div class="item-overlay">
+        <span>View Project</span>
+      </div>
+    </div>
+    <div class="item-content">
+      <span class="item-tag">Performing Arts</span>
+      <h3 class="item-title">Gymnadance</h3>
+      <p class="item-desc">Elegant ballet academy website with class scheduling, performance galleries, student portals, and a graceful design that reflects the art of dance.</p>
+      <div class="item-tech">
+        <span>Vue.js</span>
+        <span>Node.js</span>
+        <span>MongoDB</span>
+        <span>GSAP</span>
+      </div>
+      <div class="item-features">
+        <span>Class scheduling</span>
+        <span>Performance galleries</span>
+        <span>Student portal</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-meta">— What clients say</div>
+  <div class="section-title">Kind words<br>from our clients.</div>
+  <div class="testimonial-grid">
+    <div class="testimonial-card">
+      <div class="testimonial-text">
+        "Lunaric Visions transformed our online presence. Their attention to detail and understanding of our brand was exceptional. The new site has significantly increased our bookings."
+      </div>
+      <div class="testimonial-author">
+        <span class="author-name">— Maria T.</span>
+        <span class="author-role">OceanLand Resorts</span>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-text">
+        "Working with Ashraf, Reina, and Mouhammad was a dream. They took our vision and elevated it beyond our expectations. The platform they built for us is simply stunning."
+      </div>
+      <div class="testimonial-author">
+        <span class="author-name">— David K.</span>
+        <span class="author-role">Sanctum International</span>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-text">
+        "The team at Lunaric Visions truly cares about their craft. Our new website has become a cornerstone of our brand identity and has helped us reach new audiences globally."
+      </div>
+      <div class="testimonial-author">
+        <span class="author-name">— Sarah J.</span>
+        <span class="author-role">YG Media</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="cta-container">
+    <h2>Ready to create<br>something extraordinary?</h2>
+    <p>Let's discuss how we can bring your vision to life.</p>
+    <a href="contact.html" class="btn-primary">Start your project</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo-wrapper">
+      <img src="Images/Logo.png" alt="Lunaric Visions" class="footer-logo-image">
+    </div>
+    <div class="footer-logo-text">
+      <span class="logo-icon">◆</span>
+      Lunaric<span>Visions</span>
+    </div>
+    <p>© 2026 · Crafted by Ashraf Ajab, Reina Zeineddine & Mouhammad Hassanieh</p>
+    <p class="footer-tagline">Based in Lebanon · Serving the world · Built with obsession</p>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/company/lunaricvisions" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://www.instagram.com/lunaricvisions/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="JS/portfolio.js"></script>
+</body>
+</html>

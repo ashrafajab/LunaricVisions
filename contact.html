@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact · Lunaric Visions</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="shortcut icon" href="Images/Logo.png" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/contact.css">
+</head>
+<body>
+
+<!-- custom cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<!-- preloader -->
+<div class="preloader">
+  <div class="preloader-content">
+    <div class="preloader-logo">
+      <img src="Images/Logo.png" alt="Lunaric Visions" class="logo-img preloader-logo-img">
+    </div>
+    <div class="preloader-bar"></div>
+    <p>Preparing to connect</p>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="logo">
+    <img src="Images/Logo.png" alt="Lunaric Visions" class="logo-img header-logo-img">
+    Lunaric<span>Visions</span>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+  <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="contact-hero">
+  <div class="hero-bg"></div>
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-line"></span>
+        <span class="tag-text">Get in touch</span>
+      </div>
+      <h1>
+        <span class="line">Start</span>
+        <span class="line">Your</span>
+        <span class="line highlight">Journey</span>
+      </h1>
+      <p class="hero-sub">
+        Every exceptional project begins with a conversation. Share your vision with us, and let's explore how we can bring it to life with uncompromising craftsmanship.
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-number">24h</span>
+          <span class="stat-label">Response Time</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number">48h</span>
+          <span class="stat-label">Consultation</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number">∞</span>
+          <span class="stat-label">Possibilities</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-logo-wrapper">
+        <img src="Images/Logo.png" alt="Lunaric Visions" class="hero-logo-display">
+        <div class="hero-logo-glow"></div>
+        <div class="hero-logo-glow-secondary"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT GRID -->
+<section class="contact-grid">
+  <!-- CONTACT FORM -->
+  <div class="contact-form-container">
+    <span class="section-label">Start a Project</span>
+    <h2 class="form-title">Tell us about<br>your vision.</h2>
+    <form id="contactForm" novalidate>
+      <div class="form-group">
+        <label class="form-label">Full Name <span class="required">*</span></label>
+        <input type="text" class="form-input" id="name" placeholder="Your full name" required>
+        <div class="error-message" id="nameError">Please enter your full name</div>
+      </div>
+      
+      <div class="form-group">
+        <label class="form-label">Email Address <span class="required">*</span></label>
+        <input type="email" class="form-input" id="email" placeholder="you@example.com" required>
+        <div class="error-message" id="emailError">Please enter a valid email address</div>
+      </div>
+      
+      <div class="form-group">
+        <label class="form-label">Company / Organization</label>
+        <input type="text" class="form-input" id="company" placeholder="Your company name">
+      </div>
+      
+      <div class="form-group">
+        <label class="form-label">Project Type <span class="required">*</span></label>
+        <select class="form-select" id="projectType" required>
+          <option value="">Select project type</option>
+          <option value="website">Full Website</option>
+          <option value="ecommerce">E-commerce Platform</option>
+          <option value="webapp">Web Application</option>
+          <option value="redesign">Website Redesign</option>
+          <option value="consulting">Consulting & Strategy</option>
+          <option value="other">Other</option>
+        </select>
+        <div class="error-message" id="projectTypeError">Please select a project type</div>
+      </div>
+      
+      <div class="form-group">
+        <label class="form-label">Budget Range <span class="required">*</span></label>
+        <select class="form-select" id="budget" required>
+          <option value="">Select budget range</option>
+          <option value="250-750">$250 – $750 (Foundation)</option>
+          <option value="800-1300">$800 – $1,300 (Growth)</option>
+          <option value="1500-3000">$1,500 – $3,000</option>
+          <option value="3000-5000">$3,000 – $5,000</option>
+          <option value="5000-10000">$5,000 – $10,000</option>
+          <option value="10000+">$10,000+</option>
+        </select>
+        <div class="error-message" id="budgetError">Please select a budget range</div>
+      </div>
+      
+      <div class="form-group">
+        <label class="form-label">Project Details <span class="required">*</span></label>
+        <textarea class="form-textarea" id="message" placeholder="Tell us about your vision, timeline, and any specific requirements..." required></textarea>
+        <div class="error-message" id="messageError">Please tell us about your project</div>
+      </div>
+      
+      <button type="submit" class="submit-button">
+        <span>Send Inquiry</span>
+        <i class="fas fa-arrow-right"></i>
+      </button>
+      
+      <div class="success-message" id="successMessage">
+        <i class="fas fa-check-circle"></i>
+        <span>Thank you for your inquiry! We'll respond within 24 hours.</span>
+      </div>
+    </form>
+  </div>
+
+  <!-- CONTACT INFO -->
+  <div class="contact-info-container">
+    <span class="section-label">Get in Touch</span>
+    <h2 class="form-title">Let's connect.</h2>
+    
+    <div class="contact-methods">
+      <div class="contact-method">
+        <div class="method-icon">
+          <i class="fas fa-envelope"></i>
+        </div>
+        <div class="method-content">
+          <h3 class="method-title">Email</h3>
+          <p class="method-detail">For general inquiries and project discussions</p>
+          <a href="mailto:lunaricvisions@gmail.com" class="method-link">
+            lunaricvisions@gmail.com
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="contact-method">
+        <div class="method-icon">
+          <i class="fas fa-calendar-alt"></i>
+        </div>
+        <div class="method-content">
+          <h3 class="method-title">Schedule a Call</h3>
+          <p class="method-detail">Book a consultation to discuss your project in detail</p>
+          <a href="#" class="method-link" id="scheduleCall">
+            Book a Discovery Call
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="contact-method">
+        <div class="method-icon">
+          <i class="fas fa-map-marker-alt"></i>
+        </div>
+        <div class="method-content">
+          <h3 class="method-title">Location</h3>
+          <p class="method-detail">Based in Lebanon</p>
+          <p class="method-detail" style="color: var(--text-secondary); font-weight: 300;">Serving clients worldwide</p>
+        </div>
+      </div>
+      
+      <div class="contact-method">
+        <div class="method-icon">
+          <i class="fas fa-clock"></i>
+        </div>
+        <div class="method-content">
+          <h3 class="method-title">Response Time</h3>
+          <p class="method-detail">We respond to all inquiries within 24 hours</p>
+          <p class="method-detail" style="color: var(--text-secondary); font-weight: 300;">Initial consultations scheduled within 48 hours</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="contact-social">
+      <span class="social-label">Connect with us</span>
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/company/lunaricvisions" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/lunaricvisions/" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS OVERVIEW -->
+<section class="contact-process">
+  <div class="process-container">
+    <span class="section-label">Our Process</span>
+    <h2 class="process-title">What happens<br>next.</h2>
+    <p class="process-sub">After you submit your inquiry, here's what you can expect from our collaborative process.</p>
+    
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-number">01</div>
+        <div class="step-content">
+          <h3 class="step-title">Initial Consultation</h3>
+          <p class="step-desc">We'll schedule a call to discuss your vision, objectives, and requirements in detail. This helps us understand your needs and determine if we're the right fit.</p>
+          <span class="step-time">~30-45 minutes</span>
+        </div>
+      </div>
+      
+      <div class="process-step">
+        <div class="step-number">02</div>
+        <div class="step-content">
+          <h3 class="step-title">Proposal & Strategy</h3>
+          <p class="step-desc">We'll prepare a comprehensive proposal outlining our approach, timeline, and investment. This includes creative direction, technical specifications, and project milestones.</p>
+          <span class="step-time">~2-3 days</span>
+        </div>
+      </div>
+      
+      <div class="process-step">
+        <div class="step-number">03</div>
+        <div class="step-content">
+          <h3 class="step-title">Project Kickoff</h3>
+          <p class="step-desc">Once approved, we'll begin the discovery phase and start bringing your vision to life. You'll have a dedicated project manager and regular check-ins throughout.</p>
+          <span class="step-time">~5-10 weeks</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="faq-section">
+  <div class="faq-container">
+    <span class="section-label">Common Questions</span>
+    <h2 class="faq-title">Frequently<br>asked questions.</h2>
+    
+    <div class="faq-grid">
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>What is your typical project timeline?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Project timelines vary based on scope and complexity. A typical website project takes 8-12 weeks from discovery to launch. E-commerce platforms and complex applications may take 12-20 weeks. We'll provide a detailed timeline during our proposal phase.</p>
+        </div>
+      </div>
+      
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>Do you work with international clients?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Yes, we work with clients worldwide. We're experienced in managing remote collaborations across time zones. Our process is designed to be seamless regardless of location, with regular video calls and collaborative tools to keep you involved at every stage.</p>
+        </div>
+      </div>
+      
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>What is your Squarespace-first approach?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>We use Squarespace as our creative canvas during the design phase, allowing for rapid prototyping and visual exploration without technical constraints. Once the design is approved, we transition to custom code to ensure optimal performance, unique interactions, and complete design control.</p>
+        </div>
+      </div>
+      
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>What does the investment typically include?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Our projects include discovery and strategy, visual design, custom development, content implementation, testing, training, and launch support. We also offer ongoing maintenance and optimization packages. All pricing is customized based on project scope and requirements.</p>
+        </div>
+      </div>
+      
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>Do you offer ongoing support after launch?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Yes, we offer comprehensive support and maintenance packages. This includes regular updates, security monitoring, performance optimization, content updates, and priority support. We're committed to the long-term success of your digital presence.</p>
+        </div>
+      </div>
+      
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>What industries do you specialize in?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>We work across a diverse range of industries including luxury hospitality, creative agencies, financial services, e-commerce, lifestyle brands, cultural institutions, and media. Our team brings a wealth of experience from various sectors, allowing us to adapt our approach to your specific needs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="cta-container">
+    <div class="cta-content">
+      <span class="section-label" style="color: var(--accent-beige);">Ready to begin</span>
+      <h2>Let's create<br>something extraordinary.</h2>
+      <p>We're ready to bring your vision to life. Start the conversation today.</p>
+      <a href="#contactForm" class="btn-primary">Start your project</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo-wrapper">
+      <img src="Images/Logo.png" alt="Lunaric Visions" class="footer-logo-image">
+    </div>
+    <div class="footer-logo-text">
+      <span class="logo-icon">◆</span>
+      Lunaric<span>Visions</span>
+    </div>
+    <p>© 2026 · Crafted by Ashraf Ajab, Reina Zeineddine & Mouhammad Hassanieh</p>
+    <p class="footer-tagline">Based in Lebanon · Serving the world · Built with obsession</p>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/company/lunaricvisions" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://www.instagram.com/lunaricvisions/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="JS/contact.js"></script>
+</body>
+</html>
