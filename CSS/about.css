@@ -62,7 +62,7 @@ body {
   margin-right: 8px;
 }
 
-/* ===== HERO LOGO (same as home page) ===== */
+/* ===== ABOUT HERO LOGO (same as home page) ===== */
 .about-hero-visual {
   position: relative;
   height: 400px;
@@ -132,10 +132,10 @@ body {
   50% { transform: scale(1.3); opacity: 0.8; }
 }
 
-/* ===== TEAM MEMBER PHOTOS ===== */
+/* ===== TEAM MEMBER AVATARS ===== */
 .member-avatar {
-  height: 280px;
-  width: 280px;
+  height: 300px;
+  width: 300px;
   border-radius: 50%;
   position: relative;
   display: flex;
@@ -144,6 +144,18 @@ body {
   overflow: hidden;
   flex-shrink: 0;
   background: var(--secondary-dark);
+  border: 1px solid var(--border-color);
+}
+
+.member-initials {
+  font-family: var(--font-display);
+  font-size: 4.5rem;
+  font-weight: 400;
+  color: var(--accent-beige);
+  position: relative;
+  z-index: 2;
+  opacity: 0.75;
+  letter-spacing: 3px;
 }
 
 .member-photo {
@@ -167,8 +179,8 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 300px;
-  height: 300px;
+  width: 320px;
+  height: 320px;
   border-radius: 50%;
   pointer-events: none;
   z-index: 2;
@@ -680,6 +692,8 @@ section {
   display: flex;
   flex-direction: column;
   gap: 60px;
+  max-width: 1150px;
+  margin: 0 auto;
 }
 
 .team-member-full {
@@ -696,9 +710,10 @@ section {
 
 .member-profile {
   display: grid;
-  grid-template-columns: 280px 1fr;
+  grid-template-columns: 300px 1fr;
   gap: 50px;
-  padding: 40px;
+  padding: 45px 50px;
+  align-items: center;
 }
 
 .member-profile.reverse {
@@ -710,7 +725,7 @@ section {
 }
 
 .member-profile-content {
-  padding: 10px 0;
+  padding: 5px 0;
 }
 
 .member-header {
@@ -722,12 +737,12 @@ section {
   font-size: 2.2rem;
   font-weight: 600;
   color: var(--accent-beige);
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
 .member-role {
   font-family: var(--font-alt);
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   color: var(--accent-gold);
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -765,18 +780,6 @@ section {
   color: var(--text-secondary);
   letter-spacing: 0.5px;
   text-transform: uppercase;
-}
-
-
-.member-initials {
-  font-family: var(--font-display);
-  font-size: 4rem;
-  font-weight: 400;
-  color: var(--accent-beige);
-  position: relative;
-  z-index: 2;
-  opacity: 0.7;
-  letter-spacing: 2px;
 }
 
 .member-social {
@@ -851,9 +854,6 @@ section {
   font-weight: 300;
 }
 
-/* Selected Projects (if needed) */
-/* ... */
-
 /* Contact CTA */
 .contact-cta {
   padding: 80px 60px 120px;
@@ -925,12 +925,17 @@ footer {
     font-size: 3.5rem;
   }
   .member-profile {
-    grid-template-columns: 220px 1fr;
-    gap: 30px;
+    grid-template-columns: 260px 1fr;
+    gap: 40px;
+    padding: 40px;
   }
   .member-avatar {
-    width: 220px;
-    height: 220px;
+    width: 260px;
+    height: 260px;
+  }
+  .avatar-glow {
+    width: 280px;
+    height: 280px;
   }
   .hero-logo-display {
     width: 300px;
@@ -963,16 +968,24 @@ footer {
   .menu-toggle {
     display: block;
   }
-  .member-profile {
+  .member-profile,
+  .member-profile.reverse {
     grid-template-columns: 1fr;
     text-align: center;
-    padding: 30px;
-  }
-  .member-profile.reverse {
+    padding: 40px 30px;
     direction: ltr;
   }
   .member-avatar {
     margin: 0 auto;
+    width: 240px;
+    height: 240px;
+  }
+  .member-initials {
+    font-size: 3.8rem;
+  }
+  .avatar-glow {
+    width: 260px;
+    height: 260px;
   }
   .member-expertise {
     justify-content: center;
@@ -1048,6 +1061,12 @@ footer {
   .preloader-logo-img {
     width: 90px;
   }
+  .member-name {
+    font-size: 1.8rem;
+  }
+  .member-profile {
+    padding: 35px 25px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -1065,8 +1084,15 @@ footer {
     width: 180px;
     height: 180px;
   }
+  .member-initials {
+    font-size: 3rem;
+  }
+  .avatar-glow {
+    width: 200px;
+    height: 200px;
+  }
   .member-name {
-    font-size: 1.8rem;
+    font-size: 1.6rem;
   }
   .cta-container h2 {
     font-size: 2rem;
