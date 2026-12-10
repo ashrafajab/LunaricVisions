@@ -177,7 +177,7 @@ body {
 
 /* ===== MEMBER PHOTOS ===== */
 .member-visual {
-  height: 220px;
+  height: 280px;
   width: 100%;
   position: relative;
   display: flex;
@@ -189,13 +189,13 @@ body {
 
 .member-initials {
   font-family: var(--font-display);
-  font-size: 4rem;
+  font-size: 5rem;
   font-weight: 400;
   color: var(--accent-beige);
   position: relative;
   z-index: 2;
   opacity: 0.7;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
 }
 
 .member-photo {
@@ -226,7 +226,7 @@ body {
 }
 
 /* ============================================================ */
-/* ===== FIXED: WORK / PORTFOLIO IMAGES - 19:10 RATIO ===== */
+/* ===== WORK / PORTFOLIO IMAGES - 19:10 RATIO ===== */
 /* ============================================================ */
 .work-visual {
   width: 100%;
@@ -237,7 +237,6 @@ body {
   overflow: hidden;
   background: var(--secondary-dark);
   border-bottom: 1px solid var(--border-color);
-  /* 19:10 aspect ratio - matches 1900x1000 images */
   aspect-ratio: 19 / 10;
 }
 
@@ -667,12 +666,17 @@ section {
   font-family: var(--font-body);
 }
 
-/* Team Showcase */
+/* ============================================================ */
+/* ===== TEAM SHOWCASE - UPDATED FOR 2 CO-FOUNDERS ===== */
+/* ============================================================ */
 .team-showcase {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
   margin-bottom: 80px;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .team-member {
@@ -696,7 +700,7 @@ section {
 }
 
 .member-details {
-  padding: 30px 30px 35px;
+  padding: 35px 35px 40px;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -708,10 +712,10 @@ section {
 
 .member-name {
   font-family: var(--font-display);
-  font-size: 1.5rem;
+  font-size: 1.7rem;
   font-weight: 600;
   color: var(--accent-beige);
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
 .member-role {
@@ -723,13 +727,13 @@ section {
 }
 
 .member-bio {
-  margin-bottom: 20px;
+  margin-bottom: 22px;
   flex: 1;
 }
 
 .member-bio p {
   color: var(--text-secondary);
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   line-height: 1.8;
   font-weight: 300;
 }
@@ -738,11 +742,11 @@ section {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
 .member-expertise span {
-  padding: 4px 14px;
+  padding: 5px 14px;
   background: rgba(201, 168, 124, 0.06);
   border: 1px solid var(--border-color);
   font-family: var(--font-alt);
@@ -1323,15 +1327,15 @@ footer p {
   .section-title {
     font-size: 3.5rem;
   }
-  .team-showcase {
-    grid-template-columns: 1fr 1fr;
-  }
   .hero-logo-display {
     width: 400px;
   }
   .hero-logo-glow {
     width: 550px;
     height: 550px;
+  }
+  .team-showcase {
+    max-width: 100%;
   }
 }
 
@@ -1382,7 +1386,7 @@ footer p {
     display: block;
   }
   .member-visual {
-    height: 200px;
+    height: 240px;
   }
 }
 
@@ -1441,6 +1445,7 @@ footer p {
   }
   .team-showcase {
     grid-template-columns: 1fr;
+    gap: 30px;
   }
   footer {
     padding: 40px 30px;
@@ -1456,7 +1461,16 @@ footer p {
     width: 90px;
   }
   .member-visual {
-    height: 180px;
+    height: 220px;
+  }
+  .member-initials {
+    font-size: 4rem;
+  }
+  .member-details {
+    padding: 30px;
+  }
+  .member-name {
+    font-size: 1.5rem;
   }
 }
 
@@ -1505,6 +1519,9 @@ footer p {
     width: 70px;
   }
   .member-visual {
-    height: 160px;
+    height: 180px;
+  }
+  .member-initials {
+    font-size: 3rem;
   }
 }
