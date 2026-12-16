@@ -1,432 +1,239 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Lunaric Visions · Luxury Digital Craft</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lunaric Visions · Digital Experiences of Distinction</title>
+  <meta name="description" content="Lunaric Visions is the independent web studio of Ashraf Ajab. Custom websites designed and built in Lebanon for clients around the world.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="Images/favicon.png" type="image/png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="shortcut icon" href="Images/Logo.png" type="image/x-icon">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="CSS/home.css">
+  <link rel="stylesheet" href="CSS/site.css">
 </head>
 <body>
-
-<!-- custom cursor -->
-<div class="cursor-dot"></div>
-<div class="cursor-outline"></div>
-
-<!-- preloader -->
-<div class="preloader">
-  <div class="preloader-content">
-    <div class="preloader-logo">
-      <img src="Images/Logo.png" alt="Lunaric Visions" class="logo-img preloader-logo-img">
-    </div>
-    <div class="preloader-bar"></div>
-    <p>Curating excellence</p>
-  </div>
-</div>
-
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
 <header class="site-header">
-  <div class="logo">
-    <img src="Images/Logo.png" alt="Lunaric Visions" class="logo-img header-logo-img">
-    Lunaric<span>Visions</span>
+  <div class="wrap">
+    <a href="index.html" class="logo"><img src="Images/Logo.png" alt="">Lunaric <span>Visions</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-line">Start a project</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
   </div>
-  <nav>
-    <a href="index.html" class="active">Home</a>
-    <a href="about.html">About</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-  <div class="menu-toggle"><i class="fas fa-bars"></i></div>
 </header>
-
 <main>
 
-<!-- HERO -->
-<section class="hero" id="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-container">
-    <div class="hero-content">
-      <div class="hero-tag">
-        <span class="tag-line"></span>
-        <span class="tag-text">Est. 2024 · Beirut · Global</span>
-      </div>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="meta hero-fade">Est. 2024 · Beirut · Global</span>
       <h1>
-        <span class="line">Digital</span>
-        <span class="line highlight">Experiences</span>
-        <span class="line">of</span>
-        <span class="line">Distinction</span>
+        <span class="row"><span>Digital</span></span>
+        <span class="row"><span class="gold">Experiences</span></span>
+        <span class="row"><span>of Distinction</span></span>
       </h1>
-      <p class="hero-sub">
-        We are Ashraf and Reina — two partners united by a shared obsession for digital craftsmanship. From Lebanon to the world, we create with purpose.
-      </p>
-      <div class="hero-actions">
-        <a href="#work" class="btn-primary">Explore our work</a>
-        <a href="#contact" class="btn-ghost">Let's collaborate</a>
+      <p class="lead hero-fade">Lunaric Visions is the independent studio of Ashraf Ajab, built on a single obsession: digital craftsmanship. From Lebanon to the world, every site is created with purpose.</p>
+      <div class="actions hero-fade">
+        <a href="#work" class="btn btn-gold"><span>Explore the work</span> <i class="fas fa-arrow-right"></i></a>
+        <a href="contact.html" class="btn btn-line">Let&rsquo;s collaborate</a>
       </div>
     </div>
-    <div class="hero-visual">
-      <div class="hero-logo-wrapper">
-        <img src="Images/Logo.png" alt="Lunaric Visions" class="hero-logo-display">
-        <div class="hero-logo-glow"></div>
-        <div class="hero-logo-glow-secondary"></div>
+    <div class="orb">
+        <div class="glow"></div>
+        <canvas role="img" aria-label="Tonight's moon over Beirut"></canvas>
+        <div class="ring"></div><div class="ring two"></div>
+        <img class="mark" src="Images/Logo.png" alt="Lunaric Visions monogram">
       </div>
-    </div>
   </div>
-  
-  <div class="hero-stats-container">
-    <div class="hero-stat">
-      <span class="stat-number" data-target="2">0</span>
-      <span class="stat-label">Partners</span>
-    </div>
-    <div class="stat-divider"></div>
-    <div class="hero-stat">
-      <span class="stat-number" data-target="2024">0</span>
-      <span class="stat-label">Founded</span>
-    </div>
-    <div class="stat-divider"></div>
-    <div class="hero-stat">
-      <span class="stat-number" data-target="∞">0</span>
-      <span class="stat-label">Ambition</span>
+  <div class="wrap">
+    <div class="hero-bar hero-fade">
+      <div><span class="stat-number" data-count="30" data-suffix="+">0</span><span class="stat-label">Projects</span></div>
+      <div><span class="stat-number" data-count="2024">0</span><span class="stat-label">Founded</span></div>
+      <div><span class="stat-number">&infin;</span><span class="stat-label">Ambition</span></div>
+      <div class="moon-cell"><div class="moon-reading"><canvas aria-hidden="true"></canvas><div><b data-moon-name>Tonight&rsquo;s moon</b><span class="bar-label">Tonight over Beirut · <span data-moon-pct></span></span></div></div></div>
     </div>
   </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about" class="about">
-  <div class="section-meta">— The Collective</div>
-  <div class="section-title">Two voices,<br>one symphony.</div>
-  
-  <div class="about-intro">
-    <p class="about-lead">We are a multidisciplinary duo united by a shared obsession for digital craftsmanship. Each of us brings a distinct expertise, yet we move as one — designing, building, and perfecting experiences that transcend the ordinary.</p>
-  </div>
+<div class="band" aria-label="Selected clients"><div class="band-track"><span>Cedars of Lebanon</span><span>Sanctum International</span><span>YG Media</span><span>OceanLand</span><span>Cedars of Lebanon</span><span>Sanctum International</span><span>YG Media</span><span>OceanLand</span></div></div>
 
-  <div class="team-showcase">
-    <!-- Ashraf Ajab -->
-    <div class="team-member">
-      <div class="member-card">
-        <div class="member-visual"> 
-          <div class="member-glow" style="background: radial-gradient(circle at 30% 30%, rgba(197, 165, 114, 0.3), transparent 70%);"></div>
-          <div class="member-initials">AA</div>
-        </div>
-        <div class="member-details">
-          <div class="member-header">
-            <h3 class="member-name">Ashraf Ajab</h3>
-            <span class="member-role">Co-Founder · Lead Developer</span>
-          </div>
-          <div class="member-bio">
-            <p>Ashraf is the technical force behind Lunaric Visions. As Lead Developer, he architects and builds the entire digital stack — from responsive front-ends to secure back-end systems. His focus is on performance, scalability, and clean, maintainable code that brings designs to life flawlessly.</p>
-          </div>
-          <div class="member-expertise">
-            <span>Back-end</span>
-            <span>Node.js</span>
-            <span>Security</span>
-            <span>System Design</span>
-            <span>Performance</span>
-            <span>DevOps</span>
-          </div>
-          <div class="member-social">
-            <a href="https://www.instagram.com/ashraf.ajab/" target="_blank"><i class="fab fa-instagram"></i></a>
-            <a href="https://github.com/ashrafajab" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/ashraf-ajab-910661330/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-          </div>
+<section class="section">
+  <div class="wrap">
+    <div class="studio">
+      <div class="reveal">
+        <span class="meta">The Studio</span>
+        <h2 class="title">One vision,<br><span class="gold">fully</span> crafted.</h2>
+        <p class="lead">Lunaric Visions is a one-person studio with no handoffs and no compromises. The same hands design, build and perfect every experience, so nothing is lost between the first idea and the final line of code.</p>
+        <p class="lead">Ashraf shapes every project from the first sketch to launch day: visual identity, interface design, responsive front-ends and secure back-end systems, with an unwavering focus on performance and detail.</p>
+        <div class="signature">— Ashraf Ajab</div>
+      </div>
+      <div class="founder-card reveal">
+      <figure class="portrait">
+        <span class="initials">AA</span>
+        <img src="Images/ashraf.jpg" alt="Ashraf Ajab">
+        <figcaption><b>Ashraf Ajab</b><span>Founder · Designer &amp; Developer</span></figcaption>
+      </figure>
+      <div class="founder-meta">
+        <div class="chips"><span>Web Design</span><span>Front-end</span><span>Back-end</span><span>Squarespace</span><span>Performance</span><span>System Design</span></div>
+        <div class="socials">
+          <a href="https://www.instagram.com/ashraf.ajab/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://github.com/ashrafajab" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/ashraf-ajab-910661330/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
         </div>
       </div>
     </div>
-
-    <!-- Reina Zeineddine -->
-    <div class="team-member">
-      <div class="member-card">
-        <div class="member-visual">
-          <div class="member-initials">RZ</div>
-          <div class="member-glow" style="background: radial-gradient(circle at 30% 30%, rgba(180, 160, 140, 0.3), transparent 70%);"></div>
-        </div>
-        <div class="member-details">
-          <div class="member-header">
-            <h3 class="member-name">Reina Zeineddine</h3>
-            <span class="member-role">Co-Founder · Creative Director</span>
-          </div>
-          <div class="member-bio">
-            <p>Reina is the creative heart of Lunaric Visions. As Creative Director, she shapes every visual and interactive experience — from brand identity and UX research to high-fidelity prototypes and design systems. She ensures that every project not only works beautifully but feels unforgettable.</p>
-          </div>
-          <div class="member-expertise">
-            <span>Front-End</span>
-            <span>Brand Strategy</span>
-            <span>UX Design</span>
-            <span>Visual Identity</span>
-            <span>Creative Direction</span>
-            <span>User Research</span>
-            <span>Prototyping</span>
-          </div>
-          <div class="member-social">
-            <a href="https://www.instagram.com/reina.zd/" target="_blank"><i class="fab fa-instagram"></i></a>
-            <a href="https://github.com/Reinazd4" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/reina-zeineddine-4a3555382/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-          </div>
-        </div>
-      </div>
     </div>
+    <div class="years"><div class="year reveal"><b>2024</b><h4>Foundation</h4><p>Started as a Squarespace design studio, focused on visual excellence and brand storytelling.</p></div><div class="year reveal"><b>2025</b><h4>Evolution</h4><p>Grew into front-end development, embracing custom code and interactivity.</p></div><div class="year reveal"><b>2026</b><h4>Expansion</h4><p>Became an independent full-stack studio, with premium back-ends and clients across the world.</p></div></div>
   </div>
+</section>
 
-  <div class="about-journey">
-    <div class="journey-timeline">
-      <div class="timeline-item">
-        <span class="timeline-year">2024</span>
-        <div class="timeline-content">
-          <h4>Foundation</h4>
-          <p>Started as a Squarespace design studio, focusing on visual excellence and brand storytelling.</p>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <span class="timeline-year">2025</span>
-        <div class="timeline-content">
-          <h4>Evolution</h4>
-          <p>Transformed into a front-end development agency, embracing custom code and interactivity.</p>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <span class="timeline-year">2026</span>
-        <div class="timeline-content">
-          <h4>Expansion</h4>
-          <p>Became a full-stack agency, adding web scraping, premium backends, and global reach.</p>
-        </div>
-      </div>
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="meta">Methodology</span><h2 class="title">The craft<br>in four <span class="gold">acts.</span></h2></div>
+      <p class="italic-note">From new moon to full: every project moves through the same four phases.</p>
+    </div>
+    <div class="acts">
+      <div class="act reveal"><span class="phase ph-new" aria-hidden="true"></span><span class="no">Act I · New moon</span><h3>Discovery</h3><p>Deep listening to understand your essence, your audience and your ambitions. Interviews, market research and a look at your competitors lay a solid foundation.</p><span class="weeks"><i class="far fa-compass"></i>1–2 weeks</span></div>
+      <div class="act reveal"><span class="phase ph-crescent" aria-hidden="true"></span><span class="no">Act II · Crescent</span><h3>Design</h3><p>Visual narratives that breathe, every interaction considered and every pixel placed. Mood boards, wireframes and high-fidelity designs that capture your brand&rsquo;s soul.</p><span class="weeks"><i class="fa-solid fa-wand-magic-sparkles"></i>1–3 weeks</span></div>
+      <div class="act reveal"><span class="phase ph-half" aria-hidden="true"></span><span class="no">Act III · Half moon</span><h3>Develop</h3><p>Clean, performant code that scales. Built for today and architected for tomorrow, with modern tools that keep your site fast and easy to maintain.</p><span class="weeks"><i class="fa-solid fa-code"></i>3–4 weeks</span></div>
+      <div class="act reveal"><span class="phase ph-full" aria-hidden="true"></span><span class="no">Act IV · Full moon</span><h3>Launch</h3><p>Careful deployment, rigorous testing and ongoing refinement. Training, documentation and support continue well beyond launch.</p><span class="weeks"><i class="fa-solid fa-rocket"></i>1–2 weeks</span></div>
     </div>
   </div>
 </section>
 
-<!-- PROCESS -->
-<section id="process" class="process">
-  <div class="section-meta">— Methodology</div>
-  <div class="section-title">The craft<br>in four acts.</div>
-  <div class="process-steps">
-    <div class="process-step">
-      <div class="step-number">01</div>
-      <div class="step-icon"><i class="far fa-compass"></i></div>
-      <h3>Discovery</h3>
-      <p>Deep listening to understand your essence, your audience, and your ambitions. We conduct stakeholder interviews, market research, and competitive analysis to lay a solid foundation.</p>
-      <div class="step-detail">1-2 weeks</div>
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="meta">Portfolio</span><h2 class="title">Selected<br><span class="gold">projects.</span></h2></div>
+      <p>Each site is designed around the people it serves, and built to perform long after launch.</p>
     </div>
-    <div class="process-step">
-      <div class="step-number">02</div>
-      <div class="step-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-      <h3>Design</h3>
-      <p>Visual narratives that breathe — every interaction considered, every pixel placed. We create mood boards, wireframes, and high-fidelity prototypes that capture your brand's soul.</p>
-      <div class="step-detail">1-3 weeks</div>
-    </div>
-    <div class="process-step">
-      <div class="step-number">03</div>
-      <div class="step-icon"><i class="fa-solid fa-code"></i></div>
-      <h3>Develop</h3>
-      <p>Clean, performant code that scales. We build for today and architect for tomorrow, using modern frameworks and best practices to ensure longevity and maintainability.</p>
-      <div class="step-detail">3-4 weeks</div>
-    </div>
-    <div class="process-step">
-      <div class="step-number">04</div>
-      <div class="step-icon"><i class="fa-solid fa-rocket"></i></div>
-      <h3>Launch</h3>
-      <p>Strategic deployment, rigorous testing, and ongoing refinement to ensure perfection. We provide training, documentation, and continuous support beyond launch.</p>
-      <div class="step-detail">1-2 weeks</div>
-    </div>
-  </div>
-</section>
-
-<!-- WORK -->
-<section id="work" class="work">
-  <div class="section-meta">— Portfolio</div>
-  <div class="section-title">Selected<br>projects.</div>
-  <div class="work-grid">
-    <div class="work-card">
-      <div class="work-visual">
-        <img src="Images/Cedars of Lebanon.png" alt="Cedars of Lebanon" class="work-photo">
-        <div class="work-overlay">
-          <span>View Project</span>
-        </div>
-      </div>
-      <div class="work-info">
-        <span class="work-tag">Cultural Heritage</span>
+    <div class="showcase">
+    <article class="project reveal" id="cedars" data-category="food">
+      <a class="shot" href="portfolio.html#cedars" aria-label="Cedars of Lebanon">
+        <div class="frame"><img src="Images/work/cedars.jpg" alt="The Cedars of Lebanon website" loading="lazy"><div class="veil"><span>View project</span></div></div>
+      </a>
+      <div>
+        <span class="tag">Lebanese Restaurant</span>
         <h3>Cedars of Lebanon</h3>
-        <p>Interactive storytelling with maps, timelines, and donation integration for preservation.</p>
-        <div class="work-tech">
-          <span>Mapbox</span>
-          <span>Stripe</span>
-          <span>GSAP</span>
-          <span>React</span>
-        </div>
-        <div class="work-features">
-          <span>Immersive storytelling</span>
-          <span>Interactive map</span>
-          <span>Donation system</span>
-        </div>
-        <a href="#" class="work-link">Discover <i class="fas fa-arrow-right"></i></a>
+        <p>A site that leads with the food: rich photography, the story of the house, menus, locations and table reservations.</p>
+        <div class="features"><span>Brand storytelling</span><span>Menus</span><span>Reservations</span></div>
+        <span class="text-link">Design &amp; development</span>
       </div>
-    </div>
-    <div class="work-card">
-      <div class="work-visual">
-        <img src="Images/YG Media.png" alt="YG Media" class="work-photo">
-        <div class="work-overlay">
-          <span>View Project</span>
-        </div>
-      </div>
-      <div class="work-info">
-        <span class="work-tag">Media & Production</span>
-        <h3>YG Media</h3>
-        <p>Dynamic video portfolio with real‑time project tracking and a custom CMS.</p>
-        <div class="work-tech">
-          <span>React</span>
-          <span>Sanity</span>
-          <span>WebSockets</span>
-          <span>Tailwind</span>
-        </div>
-        <div class="work-features">
-          <span>Video portfolio</span>
-          <span>Real-time tracker</span>
-          <span>Custom CMS</span>
-        </div>
-        <a href="#" class="work-link">Discover <i class="fas fa-arrow-right"></i></a>
-      </div>
-    </div>
-    <div class="work-card">
-      <div class="work-visual">
-        <img src="Images/Sanctum International.png" alt="Sanctum International" class="work-photo">
-        <div class="work-overlay">
-          <span>View Project</span>
-        </div>
-      </div>
-      <div class="work-info">
-        <span class="work-tag">Premium Finance</span>
+    </article>
+    <article class="project reveal" id="sanctum" data-category="business">
+      <a class="shot" href="portfolio.html#sanctum" aria-label="Sanctum International">
+        <div class="frame"><img src="Images/work/sanctum.jpg" alt="The Sanctum International website" loading="lazy"><div class="veil"><span>View project</span></div></div>
+      </a>
+      <div>
+        <span class="tag">Real Estate</span>
         <h3>Sanctum International</h3>
-        <p>Secure wealth management platform with dashboards, document exchange, and insights.</p>
-        <div class="work-tech">
-          <span>Node.js</span>
-          <span>PostgreSQL</span>
-          <span>Encryption</span>
-          <span>Vue.js</span>
-        </div>
-        <div class="work-features">
-          <span>Data security</span>
-          <span>Client dashboard</span>
-          <span>Investment engine</span>
-        </div>
-        <a href="#" class="work-link">Discover <i class="fas fa-arrow-right"></i></a>
+        <p>A confident presence for a pre-construction homes developer, with project showcases and a clear route from first visit to enquiry.</p>
+        <div class="features"><span>Project showcase</span><span>Lead capture</span><span>Bold messaging</span></div>
+        <span class="text-link">Design &amp; development</span>
+      </div>
+    </article>
+    <article class="project reveal" id="yg-media" data-category="business">
+      <a class="shot" href="portfolio.html#yg-media" aria-label="YG Media">
+        <div class="frame"><img src="Images/work/yg-media.jpg" alt="The YG Media website" loading="lazy"><div class="veil"><span>View project</span></div></div>
+      </a>
+      <div>
+        <span class="tag">Marketing Agency</span>
+        <h3>YG Media</h3>
+        <p>A bright, results-first site for a growth agency, with services, performance figures and case studies up front.</p>
+        <div class="features"><span>Results first</span><span>Service pages</span><span>Case studies</span></div>
+        <span class="text-link">Design &amp; development</span>
+      </div>
+    </article>
+    </div>
+    <div class="more-work reveal"><a href="portfolio.html" class="btn btn-line">View the full portfolio <i class="fas fa-arrow-right"></i></a></div>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="meta">Pricing</span><h2 class="title">Clear. Fair.<br>No <span class="gold">surprises.</span></h2></div>
+      <p>Three starting points. Every project gets a fixed quote after the first call, before any work begins.</p>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <span class="name">Foundation</span>
+        <div class="price">$250 – $750</div>
+        <p class="for">A focused, beautiful site to get you online properly.</p>
+        <ul><li><i class="fas fa-check"></i>1–4 custom pages</li><li><i class="fas fa-check"></i>Mobile responsive</li><li><i class="fas fa-check"></i>Basic SEO setup</li><li><i class="fas fa-check"></i>Contact form integration</li><li><i class="fas fa-check"></i>2 revisions included</li><li><i class="fas fa-check"></i>30-day support</li></ul>
+        <a href="contact.html" class="btn btn-line">Start project</a>
+      </div>
+      <div class="plan featured reveal">
+        <span class="badge">Most popular</span>
+        <span class="name">Growth</span>
+        <div class="price">$800 – $1,300</div>
+        <p class="for">For brands ready to look and perform like the leaders in their field.</p>
+        <ul><li><i class="fas fa-check"></i>5–9 custom pages</li><li><i class="fas fa-check"></i>Advanced optimization</li><li><i class="fas fa-check"></i>Squarespace design</li><li><i class="fas fa-check"></i>SEO &amp; analytics</li><li><i class="fas fa-check"></i>Social integration</li><li><i class="fas fa-check"></i>4 revisions included</li><li><i class="fas fa-check"></i>60-day support</li></ul>
+        <a href="contact.html" class="btn btn-gold"><span>Choose Growth</span> <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="plan reveal">
+        <span class="name">Enterprise</span>
+        <div class="price">$1,500+</div>
+        <p class="for">Larger platforms, custom systems and long-term care.</p>
+        <ul><li><i class="fas fa-check"></i>10+ custom pages</li><li><i class="fas fa-check"></i>Full custom CMS</li><li><i class="fas fa-check"></i>Advanced animations</li><li><i class="fas fa-check"></i>Multi-language support</li><li><i class="fas fa-check"></i>Unlimited revisions</li><li><i class="fas fa-check"></i>Priority support</li><li><i class="fas fa-check"></i>1-year maintenance</li></ul>
+        <a href="contact.html" class="btn btn-line">Schedule consult</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PACKAGING -->
-<section id="packaging" class="packaging">
-  <div class="section-meta">— Pricing</div>
-  <div class="section-title">Clear. Fair.<br>No surprises.</div>
-  <div class="packaging-grid">
-    <div class="package-card">
-      <div class="package-header">
-        <span class="package-name">Foundation</span>
-        <span class="package-price">$250 – $750</span>
-      </div>
-      <ul>
-        <li><i class="fas fa-check"></i> 1-4 custom pages</li>
-        <li><i class="fas fa-check"></i> Mobile responsive</li>
-        <li><i class="fas fa-check"></i> Basic SEO setup</li>
-        <li><i class="fas fa-check"></i> Contact form integration</li>
-        <li><i class="fas fa-check"></i> 2 revisions included</li>
-        <li><i class="fas fa-check"></i> 30-day support</li>
-      </ul>
-      <a href="#contact" class="btn-outline">Start project</a>
+<section class="closing">
+  <div class="wrap reveal">
+    <img src="Images/Logo.png" alt="">
+    <span class="meta">Connect</span>
+    <h2>Let&rsquo;s build <span class="gold">something</span> bold.</h2>
+    <p>Whether it&rsquo;s a full-scale platform or a visionary idea, every message gets a personal reply within 24 hours.</p>
+    <div class="actions">
+      <a href="contact.html" class="btn btn-gold"><span>Start your project</span> <i class="fas fa-arrow-right"></i></a>
+      <a href="mailto:lunaricvisions@gmail.com" class="btn btn-line">lunaricvisions@gmail.com</a>
     </div>
-    <div class="package-card featured">
-      <div class="package-header">
-        <span class="package-name">Growth</span>
-        <span class="package-price">$800 – $1,300</span>
-        <span class="popular-badge">Most popular</span>
-      </div>
-      <ul>
-        <li><i class="fas fa-check"></i> 5-9 custom pages</li>
-        <li><i class="fas fa-check"></i> Advanced optimization</li>
-        <li><i class="fas fa-check"></i> Squarespace design</li>
-        <li><i class="fas fa-check"></i> SEO & analytics</li>
-        <li><i class="fas fa-check"></i> Social integration</li>
-        <li><i class="fas fa-check"></i> 4 revisions included</li>
-        <li><i class="fas fa-check"></i> 60-day support</li>
-      </ul>
-      <a href="#contact" class="btn-primary">Choose Growth</a>
-    </div>
-    <div class="package-card">
-      <div class="package-header">
-        <span class="package-name">Enterprise</span>
-        <span class="package-price">$1,500+</span>
-      </div>
-      <ul>
-        <li><i class="fas fa-check"></i> 10+ custom pages</li>
-        <li><i class="fas fa-check"></i> Full custom CMS</li>
-        <li><i class="fas fa-check"></i> Advanced animations</li>
-        <li><i class="fas fa-check"></i> Multi‑language support</li>
-        <li><i class="fas fa-check"></i> Unlimited revisions</li>
-        <li><i class="fas fa-check"></i> Priority support</li>
-        <li><i class="fas fa-check"></i> 1-year maintenance</li>
-      </ul>
-      <a href="#contact" class="btn-outline">Schedule consult</a>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="contact">
-  <div class="section-meta">— Connect</div>
-  <div class="section-title">Let's build<br>something bold.</div>
-  <div class="contact-container">
-    <div class="contact-info">
-      <p>Reach out — we respond within 24 hours. Whether it's a full‑scale platform or a visionary idea, we're here to make it real.</p>
-      <div class="contact-details">
-        <div><i class="fas fa-envelope"></i> lunaricvisions@gmail.com</div>
-        <div><i class="fas fa-map-marker-alt"></i> Lebanon · Global</div>
-        <div><i class="fas fa-clock"></i> Response within 24 hours</div>
-      </div>
-      <div class="contact-social">
-        <a href="https://www.linkedin.com/company/lunaricvisions" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://www.instagram.com/lunaricvisions" target="_blank"><i class="fab fa-instagram"></i></a>
-      </div>
-    </div>
-    <form class="contact-form" id="contactForm">
-      <div class="form-group">
-        <input type="text" id="name" placeholder="Your name" required>
-      </div>
-      <div class="form-group">
-        <input type="email" id="email" placeholder="Email address" required>
-      </div>
-      <div class="form-group">
-        <input type="text" id="company" placeholder="Company / project">
-      </div>
-      <div class="form-group">
-        <textarea id="message" placeholder="Tell us about your vision, timeline, and budget..." rows="4"></textarea>
-      </div>
-      <button type="submit" class="btn-primary">Send inquiry</button>
-    </form>
   </div>
 </section>
 
 </main>
-
 <footer>
-  <div class="footer-content">
-    <div class="footer-logo-wrapper">
-      <img src="Images/Logo.png" alt="Lunaric Visions" class="footer-logo-image">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo"><img src="Images/Logo.png" alt="">Lunaric <span>Visions</span></a>
+        <p>Digital experiences of distinction, designed and built in Lebanon for clients around the world.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="mailto:lunaricvisions@gmail.com"><i class="fas fa-envelope"></i>Email</a>
+        <a href="https://www.instagram.com/lunaricvisions/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i>Instagram</a>
+        <a href="https://www.linkedin.com/company/lunaricvisions" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i>LinkedIn</a>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <a href="contact.html"><i class="fas fa-calendar-alt"></i>Book a call</a>
+        <a href="index.html#pricing"><i class="fas fa-gem"></i>Pricing</a>
+        <a href="portfolio.html"><i class="fas fa-layer-group"></i>Selected work</a>
+      </div>
     </div>
-    <div class="footer-logo-text">
-      <span class="logo-icon">◆</span>
-      Lunaric<span>Visions</span>
-    </div>
-    <p>© 2026 · Crafted by Ashraf Ajab & Reina Zeineddine</p>
-    <p class="footer-tagline">Based in Lebanon · Serving the world · Built with obsession</p>
-    <div class="social-links">
-      <a href="https://www.linkedin.com/company/lunaricvisions" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-      <a href="https://www.instagram.com/lunaricvisions/" target="_blank"><i class="fab fa-instagram"></i></a>
+    <div class="foot-base">
+      <span>&copy; <span data-year>2026</span> · Crafted by Ashraf Ajab</span>
+      <span>Based in Lebanon · Serving the world · Built with obsession</span>
+      <span class="live" data-clock>Beirut</span>
     </div>
   </div>
 </footer>
-
-<script src="JS/home.js"></script>
+<script src="JS/site.js"></script>
 </body>
 </html>
